@@ -1,6 +1,6 @@
 # Weekly run 04-Dec-2026 – Daily Dose of Wise
 
-Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:55 SGT
+Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:57 SGT
 
 **Status: running**
 
@@ -12,7 +12,7 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:55 SGT
 | 4 | Write missing fields & plan | ✅ done | 04-Dec-2026 10:38 | 04-Dec-2026 10:39 | 6 rows written, plan for 7 |
 | 5 | Voiceovers | ✅ done | 04-Dec-2026 10:39 | 04-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_frankl_change | ⏳ started | 04-Dec-2026 10:40 |  |  |
-| 7 | Background reel_kay_future | ⏳ started | 04-Dec-2026 10:40 |  |  |
+| 7 | Background reel_kay_future | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:57 |  |
 | 8 | Background reel_publiliussyrus_helm | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:54 |  |
 | 9 | Background reel_nin_courage | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:54 |  |
 | 10 | Background reel_gibran_work | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:55 |  |
