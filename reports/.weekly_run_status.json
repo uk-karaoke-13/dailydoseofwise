@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 04-Dec-2026",
  "started": "04-Dec-2026 10:37",
- "updated": "04-Dec-2026 11:07",
+ "updated": "04-Dec-2026 11:08",
  "status": "running",
  "steps": [
   {
@@ -146,8 +146,10 @@
   },
   {
    "name": "Update Google Sheet",
-   "state": "started",
-   "start": "04-Dec-2026 11:07"
+   "state": "done",
+   "start": "04-Dec-2026 11:07",
+   "end": "04-Dec-2026 11:08",
+   "note": "7 rows"
   }
  ]
 }
