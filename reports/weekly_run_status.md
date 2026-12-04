@@ -26,6 +26,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:06 SGT
 | 18 | Render reel_publiliussyrus_helm | ✅ done | 04-Dec-2026 11:03 | 04-Dec-2026 11:04 |  |
 | 19 | Render reel_gita_action | ✅ done | 04-Dec-2026 11:04 | 04-Dec-2026 11:05 |  |
 | 20 | Check reels | ✅ done | 04-Dec-2026 11:06 | 04-Dec-2026 11:06 | 7 of 7 OK, 1080x1920 30fps 11.8-14.8s, audio |
-| 21 | Upload to GitHub | ⏳ started | 04-Dec-2026 11:06 |  |  |
+| 21 | Upload to GitHub | ✅ done | 04-Dec-2026 11:06 | 04-Dec-2026 11:06 | 7 files, commit 00f0d1b |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
