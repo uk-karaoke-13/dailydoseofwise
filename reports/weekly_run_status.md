@@ -20,5 +20,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:00 SGT
 | 12 | Background reel_gita_action | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:58 |  |
 | 13 | Render reel_frankl_change | ✅ done | 04-Dec-2026 10:58 | 04-Dec-2026 10:59 |  |
 | 14 | Render reel_nin_courage | ✅ done | 04-Dec-2026 10:59 | 04-Dec-2026 11:00 |  |
+| 15 | Render reel_kay_future | ⏳ started | 04-Dec-2026 11:00 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
