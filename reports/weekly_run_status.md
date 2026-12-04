@@ -28,5 +28,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:07 SGT
 | 20 | Check reels | ✅ done | 04-Dec-2026 11:06 | 04-Dec-2026 11:06 | 7 of 7 OK, 1080x1920 30fps 11.8-14.8s, audio |
 | 21 | Upload to GitHub | ✅ done | 04-Dec-2026 11:06 | 04-Dec-2026 11:06 | 7 files, commit 00f0d1b |
 | 22 | Schedule in Buffer | ✅ done | 04-Dec-2026 11:06 | 04-Dec-2026 11:07 | 14 posts (7 IG + 7 YT) scheduled |
+| 23 | Update Google Sheet | ⏳ started | 04-Dec-2026 11:07 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
