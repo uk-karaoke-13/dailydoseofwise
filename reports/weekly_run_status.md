@@ -1,12 +1,12 @@
 # Weekly run 04-Dec-2026 – Daily Dose of Wise
 
-Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:37 SGT
+Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:38 SGT
 
 **Status: running**
 
 | # | Step | Status | Started | Finished | Note |
 |---|---|---|---|---|---|
 | 1 | Set up workspace | ✅ done | 04-Dec-2026 10:37 | 04-Dec-2026 10:37 | ok |
-| 2 | Pick dates | ⏳ started | 04-Dec-2026 10:37 |  |  |
+| 2 | Pick dates | ✅ done | 04-Dec-2026 10:37 | 04-Dec-2026 10:38 | Mon 07-Dec – Sun 13-Dec (last post 06-Dec) |
 
 _Times are Singapore time. This file is overwritten by every weekly run._

@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 04-Dec-2026",
  "started": "04-Dec-2026 10:37",
- "updated": "04-Dec-2026 10:37",
+ "updated": "04-Dec-2026 10:38",
  "status": "running",
  "steps": [
   {
@@ -13,8 +13,10 @@
   },
   {
    "name": "Pick dates",
-   "state": "started",
-   "start": "04-Dec-2026 10:37"
+   "state": "done",
+   "start": "04-Dec-2026 10:37",
+   "end": "04-Dec-2026 10:38",
+   "note": "Mon 07-Dec \u2013 Sun 13-Dec (last post 06-Dec)"
   }
  ]
 }
