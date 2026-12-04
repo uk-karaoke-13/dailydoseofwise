@@ -77,8 +77,9 @@
   },
   {
    "name": "Background reel_gita_action",
-   "state": "started",
-   "start": "04-Dec-2026 10:40"
+   "state": "done",
+   "start": "04-Dec-2026 10:40",
+   "end": "04-Dec-2026 10:58"
   }
  ]
 }
