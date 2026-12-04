@@ -13,5 +13,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:40 SGT
 | 5 | Voiceovers | ✅ done | 04-Dec-2026 10:39 | 04-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_frankl_change | ⏳ started | 04-Dec-2026 10:40 |  |  |
 | 7 | Background reel_kay_future | ⏳ started | 04-Dec-2026 10:40 |  |  |
+| 8 | Background reel_publiliussyrus_helm | ⏳ started | 04-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
