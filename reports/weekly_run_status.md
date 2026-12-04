@@ -19,5 +19,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:59 SGT
 | 11 | Background reel_brucelee_absorb | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:55 |  |
 | 12 | Background reel_gita_action | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:58 |  |
 | 13 | Render reel_frankl_change | ✅ done | 04-Dec-2026 10:58 | 04-Dec-2026 10:59 |  |
+| 14 | Render reel_nin_courage | ⏳ started | 04-Dec-2026 10:59 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
