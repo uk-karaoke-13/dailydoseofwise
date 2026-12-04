@@ -150,6 +150,11 @@
    "start": "04-Dec-2026 11:07",
    "end": "04-Dec-2026 11:08",
    "note": "7 rows"
+  },
+  {
+   "name": "Email report",
+   "state": "started",
+   "start": "04-Dec-2026 11:08"
   }
  ]
 }
