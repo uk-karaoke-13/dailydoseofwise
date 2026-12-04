@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 04-Dec-2026",
  "started": "04-Dec-2026 10:37",
- "updated": "04-Dec-2026 11:00",
+ "updated": "04-Dec-2026 11:01",
  "status": "running",
  "steps": [
   {
@@ -95,8 +95,9 @@
   },
   {
    "name": "Render reel_kay_future",
-   "state": "started",
-   "start": "04-Dec-2026 11:00"
+   "state": "done",
+   "start": "04-Dec-2026 11:00",
+   "end": "04-Dec-2026 11:01"
   }
  ]
 }
