@@ -1,6 +1,6 @@
 # Weekly run 04-Dec-2026 – Daily Dose of Wise
 
-Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:03 SGT
+Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:04 SGT
 
 **Status: running**
 
@@ -23,6 +23,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:03 SGT
 | 15 | Render reel_kay_future | ✅ done | 04-Dec-2026 11:00 | 04-Dec-2026 11:01 |  |
 | 16 | Render reel_gibran_work | ✅ done | 04-Dec-2026 11:01 | 04-Dec-2026 11:02 |  |
 | 17 | Render reel_brucelee_absorb | ✅ done | 04-Dec-2026 11:02 | 04-Dec-2026 11:03 |  |
-| 18 | Render reel_publiliussyrus_helm | ⏳ started | 04-Dec-2026 11:03 |  |  |
+| 18 | Render reel_publiliussyrus_helm | ✅ done | 04-Dec-2026 11:03 | 04-Dec-2026 11:04 |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
