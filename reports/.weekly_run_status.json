@@ -129,6 +129,11 @@
    "start": "04-Dec-2026 11:06",
    "end": "04-Dec-2026 11:06",
    "note": "7 of 7 OK, 1080x1920 30fps 11.8-14.8s, audio"
+  },
+  {
+   "name": "Upload to GitHub",
+   "state": "started",
+   "start": "04-Dec-2026 11:06"
   }
  ]
 }
