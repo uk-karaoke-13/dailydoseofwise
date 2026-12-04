@@ -22,5 +22,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 11:02 SGT
 | 14 | Render reel_nin_courage | ✅ done | 04-Dec-2026 10:59 | 04-Dec-2026 11:00 |  |
 | 15 | Render reel_kay_future | ✅ done | 04-Dec-2026 11:00 | 04-Dec-2026 11:01 |  |
 | 16 | Render reel_gibran_work | ✅ done | 04-Dec-2026 11:01 | 04-Dec-2026 11:02 |  |
+| 17 | Render reel_brucelee_absorb | ⏳ started | 04-Dec-2026 11:02 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
