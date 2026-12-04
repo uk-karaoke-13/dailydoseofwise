@@ -20,8 +20,10 @@
   },
   {
    "name": "Pick 7 quotes",
-   "state": "started",
-   "start": "04-Dec-2026 10:38"
+   "state": "done",
+   "start": "04-Dec-2026 10:38",
+   "end": "04-Dec-2026 10:38",
+   "note": "rows 72,68,110,55,133,19,24 (no Ujjwal/Rupali left)"
   }
  ]
 }
