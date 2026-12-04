@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 04-Dec-2026",
  "started": "04-Dec-2026 10:37",
- "updated": "04-Dec-2026 10:54",
+ "updated": "04-Dec-2026 10:55",
  "status": "running",
  "steps": [
   {
@@ -63,8 +63,9 @@
   },
   {
    "name": "Background reel_gibran_work",
-   "state": "started",
-   "start": "04-Dec-2026 10:40"
+   "state": "done",
+   "start": "04-Dec-2026 10:40",
+   "end": "04-Dec-2026 10:55"
   },
   {
    "name": "Background reel_brucelee_absorb",
