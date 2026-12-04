@@ -10,5 +10,6 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:39 SGT
 | 2 | Pick dates | ✅ done | 04-Dec-2026 10:37 | 04-Dec-2026 10:38 | Mon 07-Dec – Sun 13-Dec (last post 06-Dec) |
 | 3 | Pick 7 quotes | ✅ done | 04-Dec-2026 10:38 | 04-Dec-2026 10:38 | rows 72,68,110,55,133,19,24 (no Ujjwal/Rupali left) |
 | 4 | Write missing fields & plan | ✅ done | 04-Dec-2026 10:38 | 04-Dec-2026 10:39 | 6 rows written, plan for 7 |
+| 5 | Voiceovers | ⏳ started | 04-Dec-2026 10:39 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
