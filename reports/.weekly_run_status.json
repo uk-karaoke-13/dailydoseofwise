@@ -3,5 +3,11 @@
  "started": "04-Dec-2026 10:37",
  "updated": "04-Dec-2026 10:37",
  "status": "running",
- "steps": []
+ "steps": [
+  {
+   "name": "Set up workspace",
+   "state": "started",
+   "start": "04-Dec-2026 10:37"
+  }
+ ]
 }
