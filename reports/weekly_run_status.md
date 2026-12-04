@@ -16,7 +16,7 @@ Started 04-Dec-2026 10:37 SGT · Last update 04-Dec-2026 10:55 SGT
 | 8 | Background reel_publiliussyrus_helm | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:54 |  |
 | 9 | Background reel_nin_courage | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:54 |  |
 | 10 | Background reel_gibran_work | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:55 |  |
-| 11 | Background reel_brucelee_absorb | ⏳ started | 04-Dec-2026 10:40 |  |  |
+| 11 | Background reel_brucelee_absorb | ✅ done | 04-Dec-2026 10:40 | 04-Dec-2026 10:55 |  |
 | 12 | Background reel_gita_action | ⏳ started | 04-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
