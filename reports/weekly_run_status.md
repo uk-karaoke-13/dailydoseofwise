@@ -9,5 +9,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:38 SGT
 | 1 | Set up workspace | ✅ done | 11-Dec-2026 10:37 | 11-Dec-2026 10:37 | tools, voices, font, keys |
 | 2 | Pick dates | ✅ done | 11-Dec-2026 10:37 | 11-Dec-2026 10:38 | Mon 14 – Sun 20 Dec (Buffer last 13 Dec; Metricool empty) |
 | 3 | Pick 7 quotes | ✅ done | 11-Dec-2026 10:38 | 11-Dec-2026 10:38 | rows 50,44,146,54,83,123,81; no Ujjwal/Rupali left |
+| 4 | Write missing fields & plan | ⏳ started | 11-Dec-2026 10:38 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
