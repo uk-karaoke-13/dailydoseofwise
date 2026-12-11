@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 10:57",
+ "updated": "11-Dec-2026 10:58",
  "status": "running",
  "steps": [
   {
@@ -83,8 +83,9 @@
   },
   {
    "name": "Render reel_carroll_yesterday",
-   "state": "started",
-   "start": "11-Dec-2026 10:57"
+   "state": "done",
+   "start": "11-Dec-2026 10:57",
+   "end": "11-Dec-2026 10:58"
   }
  ]
 }
