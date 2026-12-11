@@ -13,5 +13,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:40 SGT
 | 5 | Voiceovers | ✅ done | 11-Dec-2026 10:39 | 11-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_mandela_education | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 7 | Background reel_thoreau_ants | ⏳ started | 11-Dec-2026 10:40 |  |  |
+| 8 | Background reel_wooden_quick | ⏳ started | 11-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
