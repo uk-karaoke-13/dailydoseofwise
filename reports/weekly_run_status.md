@@ -13,7 +13,7 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:55 SGT
 | 5 | Voiceovers | ✅ done | 11-Dec-2026 10:39 | 11-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_mandela_education | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 7 | Background reel_thoreau_ants | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
-| 8 | Background reel_wooden_quick | ⏳ started | 11-Dec-2026 10:40 |  |  |
+| 8 | Background reel_wooden_quick | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:55 |  |
 | 9 | Background reel_chesterton_badly | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
 | 10 | Background reel_carroll_yesterday | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
 | 11 | Background reel_clear_systems | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:55 |  |
