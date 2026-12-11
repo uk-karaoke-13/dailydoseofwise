@@ -11,5 +11,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:40 SGT
 | 3 | Pick 7 quotes | ✅ done | 11-Dec-2026 10:38 | 11-Dec-2026 10:38 | rows 50,44,146,54,83,123,81; no Ujjwal/Rupali left |
 | 4 | Write missing fields & plan | ✅ done | 11-Dec-2026 10:38 | 11-Dec-2026 10:39 | 7 rows scripted, plan.json |
 | 5 | Voiceovers | ✅ done | 11-Dec-2026 10:39 | 11-Dec-2026 10:40 | 7 of 7 |
+| 6 | Background reel_mandela_education | ⏳ started | 11-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
