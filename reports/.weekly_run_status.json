@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 10:54",
+ "updated": "11-Dec-2026 10:55",
  "status": "running",
  "steps": [
   {
@@ -69,8 +69,9 @@
   },
   {
    "name": "Background reel_clear_systems",
-   "state": "started",
-   "start": "11-Dec-2026 10:40"
+   "state": "done",
+   "start": "11-Dec-2026 10:40",
+   "end": "11-Dec-2026 10:55"
   },
   {
    "name": "Background reel_baldwin_faced",
