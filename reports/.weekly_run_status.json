@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 11:03",
+ "updated": "11-Dec-2026 11:04",
  "status": "running",
  "steps": [
   {
@@ -132,8 +132,10 @@
   },
   {
    "name": "Upload to GitHub",
-   "state": "started",
-   "start": "11-Dec-2026 11:03"
+   "state": "done",
+   "start": "11-Dec-2026 11:03",
+   "end": "11-Dec-2026 11:04",
+   "note": "7 reels, commit 500ead8"
   }
  ]
 }
