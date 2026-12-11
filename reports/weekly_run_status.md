@@ -28,6 +28,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:04 SGT
 | 20 | Check reels | ✅ done | 11-Dec-2026 11:03 | 11-Dec-2026 11:03 | 7 of 7 OK, no regeneration |
 | 21 | Upload to GitHub | ✅ done | 11-Dec-2026 11:03 | 11-Dec-2026 11:04 | 7 reels, commit 500ead8 |
 | 22 | Schedule in Buffer | ✅ done | 11-Dec-2026 11:04 | 11-Dec-2026 11:04 | 14 of 14 scheduled (7 IG + 7 YT) |
-| 23 | Update Google Sheet | ⏳ started | 11-Dec-2026 11:04 |  |  |
+| 23 | Update Google Sheet | ✅ done | 11-Dec-2026 11:04 | 11-Dec-2026 11:04 | 7 rows updated |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
