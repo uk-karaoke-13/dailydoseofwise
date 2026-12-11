@@ -26,5 +26,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:03 SGT
 | 18 | Render reel_wooden_quick | ✅ done | 11-Dec-2026 11:01 | 11-Dec-2026 11:02 |  |
 | 19 | Render reel_baldwin_faced | ✅ done | 11-Dec-2026 11:02 | 11-Dec-2026 11:03 |  |
 | 20 | Check reels | ✅ done | 11-Dec-2026 11:03 | 11-Dec-2026 11:03 | 7 of 7 OK, no regeneration |
+| 21 | Upload to GitHub | ⏳ started | 11-Dec-2026 11:03 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
