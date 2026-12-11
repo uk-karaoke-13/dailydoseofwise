@@ -31,6 +31,11 @@
    "start": "11-Dec-2026 10:38",
    "end": "11-Dec-2026 10:39",
    "note": "7 rows scripted, plan.json"
+  },
+  {
+   "name": "Voiceovers",
+   "state": "started",
+   "start": "11-Dec-2026 10:39"
   }
  ]
 }
