@@ -17,5 +17,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:40 SGT
 | 9 | Background reel_chesterton_badly | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 10 | Background reel_carroll_yesterday | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 11 | Background reel_clear_systems | ⏳ started | 11-Dec-2026 10:40 |  |  |
+| 12 | Background reel_baldwin_faced | ⏳ started | 11-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
