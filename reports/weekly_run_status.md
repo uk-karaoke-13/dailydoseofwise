@@ -22,5 +22,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:00 SGT
 | 14 | Render reel_thoreau_ants | ✅ done | 11-Dec-2026 10:58 | 11-Dec-2026 10:59 |  |
 | 15 | Render reel_clear_systems | ✅ done | 11-Dec-2026 10:59 | 11-Dec-2026 11:00 |  |
 | 16 | Render reel_chesterton_badly | ✅ done | 11-Dec-2026 11:00 | 11-Dec-2026 11:00 |  |
+| 17 | Render reel_mandela_education | ⏳ started | 11-Dec-2026 11:00 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
