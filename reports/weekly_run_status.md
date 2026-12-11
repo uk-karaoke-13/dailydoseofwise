@@ -24,5 +24,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:02 SGT
 | 16 | Render reel_chesterton_badly | ✅ done | 11-Dec-2026 11:00 | 11-Dec-2026 11:00 |  |
 | 17 | Render reel_mandela_education | ✅ done | 11-Dec-2026 11:00 | 11-Dec-2026 11:01 |  |
 | 18 | Render reel_wooden_quick | ✅ done | 11-Dec-2026 11:01 | 11-Dec-2026 11:02 |  |
+| 19 | Render reel_baldwin_faced | ⏳ started | 11-Dec-2026 11:02 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
