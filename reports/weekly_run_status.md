@@ -18,5 +18,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:57 SGT
 | 10 | Background reel_carroll_yesterday | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
 | 11 | Background reel_clear_systems | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:55 |  |
 | 12 | Background reel_baldwin_faced | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:57 |  |
+| 13 | Render reel_carroll_yesterday | ⏳ started | 11-Dec-2026 10:57 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
