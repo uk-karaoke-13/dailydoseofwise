@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 10:58",
+ "updated": "11-Dec-2026 10:59",
  "status": "running",
  "steps": [
   {
@@ -89,8 +89,9 @@
   },
   {
    "name": "Render reel_thoreau_ants",
-   "state": "started",
-   "start": "11-Dec-2026 10:58"
+   "state": "done",
+   "start": "11-Dec-2026 10:58",
+   "end": "11-Dec-2026 10:59"
   }
  ]
 }
