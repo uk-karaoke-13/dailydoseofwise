@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 10:59",
+ "updated": "11-Dec-2026 11:00",
  "status": "running",
  "steps": [
   {
@@ -95,8 +95,9 @@
   },
   {
    "name": "Render reel_clear_systems",
-   "state": "started",
-   "start": "11-Dec-2026 10:59"
+   "state": "done",
+   "start": "11-Dec-2026 10:59",
+   "end": "11-Dec-2026 11:00"
   }
  ]
 }
