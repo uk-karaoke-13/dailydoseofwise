@@ -1,6 +1,6 @@
 # Weekly run 11-Dec-2026 – Daily Dose of Wise
 
-Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:55 SGT
+Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:57 SGT
 
 **Status: running**
 
@@ -11,7 +11,7 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:55 SGT
 | 3 | Pick 7 quotes | ✅ done | 11-Dec-2026 10:38 | 11-Dec-2026 10:38 | rows 50,44,146,54,83,123,81; no Ujjwal/Rupali left |
 | 4 | Write missing fields & plan | ✅ done | 11-Dec-2026 10:38 | 11-Dec-2026 10:39 | 7 rows scripted, plan.json |
 | 5 | Voiceovers | ✅ done | 11-Dec-2026 10:39 | 11-Dec-2026 10:40 | 7 of 7 |
-| 6 | Background reel_mandela_education | ⏳ started | 11-Dec-2026 10:40 |  |  |
+| 6 | Background reel_mandela_education | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:57 |  |
 | 7 | Background reel_thoreau_ants | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
 | 8 | Background reel_wooden_quick | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:55 |  |
 | 9 | Background reel_chesterton_badly | ✅ done | 11-Dec-2026 10:40 | 11-Dec-2026 10:54 |  |
