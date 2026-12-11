@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 11:04",
+ "updated": "11-Dec-2026 11:05",
  "status": "running",
  "steps": [
   {
@@ -153,8 +153,10 @@
   },
   {
    "name": "Email report",
-   "state": "started",
-   "start": "11-Dec-2026 11:04"
+   "state": "done",
+   "start": "11-Dec-2026 11:04",
+   "end": "11-Dec-2026 11:05",
+   "note": "sent"
   }
  ]
 }

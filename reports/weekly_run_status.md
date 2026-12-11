@@ -1,6 +1,6 @@
 # Weekly run 11-Dec-2026 – Daily Dose of Wise
 
-Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:04 SGT
+Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:05 SGT
 
 **Status: running**
 
@@ -29,6 +29,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 11:04 SGT
 | 21 | Upload to GitHub | ✅ done | 11-Dec-2026 11:03 | 11-Dec-2026 11:04 | 7 reels, commit 500ead8 |
 | 22 | Schedule in Buffer | ✅ done | 11-Dec-2026 11:04 | 11-Dec-2026 11:04 | 14 of 14 scheduled (7 IG + 7 YT) |
 | 23 | Update Google Sheet | ✅ done | 11-Dec-2026 11:04 | 11-Dec-2026 11:04 | 7 rows updated |
-| 24 | Email report | ⏳ started | 11-Dec-2026 11:04 |  |  |
+| 24 | Email report | ✅ done | 11-Dec-2026 11:04 | 11-Dec-2026 11:05 | sent |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
