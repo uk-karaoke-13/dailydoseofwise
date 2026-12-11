@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 11-Dec-2026",
  "started": "11-Dec-2026 10:37",
- "updated": "11-Dec-2026 10:37",
+ "updated": "11-Dec-2026 10:38",
  "status": "running",
  "steps": [
   {
@@ -13,8 +13,10 @@
   },
   {
    "name": "Pick dates",
-   "state": "started",
-   "start": "11-Dec-2026 10:37"
+   "state": "done",
+   "start": "11-Dec-2026 10:37",
+   "end": "11-Dec-2026 10:38",
+   "note": "Mon 14 \u2013 Sun 20 Dec (Buffer last 13 Dec; Metricool empty)"
   }
  ]
 }
