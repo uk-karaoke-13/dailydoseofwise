@@ -15,5 +15,6 @@ Started 11-Dec-2026 10:37 SGT · Last update 11-Dec-2026 10:40 SGT
 | 7 | Background reel_thoreau_ants | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 8 | Background reel_wooden_quick | ⏳ started | 11-Dec-2026 10:40 |  |  |
 | 9 | Background reel_chesterton_badly | ⏳ started | 11-Dec-2026 10:40 |  |  |
+| 10 | Background reel_carroll_yesterday | ⏳ started | 11-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
