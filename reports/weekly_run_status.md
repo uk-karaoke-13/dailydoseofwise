@@ -16,5 +16,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:40 SGT
 | 8 | Background reel_keller_together | ⏳ started | 18-Dec-2026 10:40 |  |  |
 | 9 | Background reel_ujjwal_games | ⏳ started | 18-Dec-2026 10:40 |  |  |
 | 10 | Background reel_wilde_experience | ⏳ started | 18-Dec-2026 10:40 |  |  |
+| 11 | Background reel_pascal_shorter | ⏳ started | 18-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
