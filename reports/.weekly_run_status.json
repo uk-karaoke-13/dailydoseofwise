@@ -142,6 +142,11 @@
    "start": "18-Dec-2026 11:05",
    "end": "18-Dec-2026 11:05",
    "note": "14 posts (7 IG + 7 YT)"
+  },
+  {
+   "name": "Update Google Sheet",
+   "state": "started",
+   "start": "18-Dec-2026 11:05"
   }
  ]
 }
