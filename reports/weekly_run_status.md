@@ -1,6 +1,6 @@
 # Weekly run 18-Dec-2026 – Daily Dose of Wise
 
-Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:55 SGT
+Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:56 SGT
 
 **Status: running**
 
@@ -11,7 +11,7 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:55 SGT
 | 3 | Pick 7 quotes | ✅ done | 18-Dec-2026 10:38 | 18-Dec-2026 10:39 | 1 Ujjwal, 3 famous, 3 lesser-known |
 | 4 | Write missing fields & plan | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:39 | 7 of 7 |
 | 5 | Voiceovers | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:40 | 7 of 7 |
-| 6 | Background reel_simon_attention | ⏳ started | 18-Dec-2026 10:40 |  |  |
+| 6 | Background reel_simon_attention | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
 | 7 | Background reel_franklin_welldone | ⏳ started | 18-Dec-2026 10:40 |  |  |
 | 8 | Background reel_keller_together | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:54 |  |
 | 9 | Background reel_ujjwal_games | ⏳ started | 18-Dec-2026 10:40 |  |  |
