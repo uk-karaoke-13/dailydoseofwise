@@ -11,5 +11,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:40 SGT
 | 3 | Pick 7 quotes | ✅ done | 18-Dec-2026 10:38 | 18-Dec-2026 10:39 | 1 Ujjwal, 3 famous, 3 lesser-known |
 | 4 | Write missing fields & plan | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:39 | 7 of 7 |
 | 5 | Voiceovers | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:40 | 7 of 7 |
+| 6 | Background reel_simon_attention | ⏳ started | 18-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
