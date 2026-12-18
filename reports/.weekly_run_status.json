@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 18-Dec-2026",
  "started": "18-Dec-2026 10:37",
- "updated": "18-Dec-2026 11:01",
+ "updated": "18-Dec-2026 11:02",
  "status": "running",
  "steps": [
   {
@@ -106,8 +106,9 @@
   },
   {
    "name": "Render reel_keller_together",
-   "state": "started",
-   "start": "18-Dec-2026 11:01"
+   "state": "done",
+   "start": "18-Dec-2026 11:01",
+   "end": "18-Dec-2026 11:02"
   }
  ]
 }
