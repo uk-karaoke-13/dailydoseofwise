@@ -1,6 +1,6 @@
 # Weekly run 18-Dec-2026 – Daily Dose of Wise
 
-Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:38 SGT
+Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:39 SGT
 
 **Status: running**
 
@@ -8,6 +8,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:38 SGT
 |---|---|---|---|---|---|
 | 1 | Set up workspace | ✅ done | 18-Dec-2026 10:37 | 18-Dec-2026 10:38 |  |
 | 2 | Pick dates | ✅ done | 18-Dec-2026 10:38 | 18-Dec-2026 10:38 | 21-Dec to 27-Dec |
-| 3 | Pick 7 quotes | ⏳ started | 18-Dec-2026 10:38 |  |  |
+| 3 | Pick 7 quotes | ✅ done | 18-Dec-2026 10:38 | 18-Dec-2026 10:39 | 1 Ujjwal, 3 famous, 3 lesser-known |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
