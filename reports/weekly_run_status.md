@@ -23,5 +23,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 11:02 SGT
 | 15 | Render reel_franklin_welldone | ✅ done | 18-Dec-2026 10:59 | 18-Dec-2026 11:00 |  |
 | 16 | Render reel_wilde_experience | ✅ done | 18-Dec-2026 11:00 | 18-Dec-2026 11:01 |  |
 | 17 | Render reel_keller_together | ✅ done | 18-Dec-2026 11:01 | 18-Dec-2026 11:02 |  |
+| 18 | Render reel_pascal_shorter | ⏳ started | 18-Dec-2026 11:02 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
