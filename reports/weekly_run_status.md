@@ -12,7 +12,7 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:56 SGT
 | 4 | Write missing fields & plan | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:39 | 7 of 7 |
 | 5 | Voiceovers | ✅ done | 18-Dec-2026 10:39 | 18-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_simon_attention | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
-| 7 | Background reel_franklin_welldone | ⏳ started | 18-Dec-2026 10:40 |  |  |
+| 7 | Background reel_franklin_welldone | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
 | 8 | Background reel_keller_together | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:54 |  |
 | 9 | Background reel_ujjwal_games | ⏳ started | 18-Dec-2026 10:40 |  |  |
 | 10 | Background reel_wilde_experience | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:55 |  |
