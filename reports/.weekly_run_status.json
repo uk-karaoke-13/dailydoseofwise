@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 18-Dec-2026",
  "started": "18-Dec-2026 10:37",
- "updated": "18-Dec-2026 10:40",
+ "updated": "18-Dec-2026 10:54",
  "status": "running",
  "steps": [
   {
@@ -50,8 +50,9 @@
   },
   {
    "name": "Background reel_keller_together",
-   "state": "started",
-   "start": "18-Dec-2026 10:40"
+   "state": "done",
+   "start": "18-Dec-2026 10:40",
+   "end": "18-Dec-2026 10:54"
   },
   {
    "name": "Background reel_ujjwal_games",
