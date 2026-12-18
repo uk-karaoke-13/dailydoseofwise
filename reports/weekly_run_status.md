@@ -29,5 +29,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 11:06 SGT
 | 21 | Upload to GitHub | ✅ done | 18-Dec-2026 11:04 | 18-Dec-2026 11:05 | 7 of 7 |
 | 22 | Schedule in Buffer | ✅ done | 18-Dec-2026 11:05 | 18-Dec-2026 11:05 | 14 posts (7 IG + 7 YT) |
 | 23 | Update Google Sheet | ✅ done | 18-Dec-2026 11:05 | 18-Dec-2026 11:06 | 7 rows |
+| 24 | Email report | ⏳ started | 18-Dec-2026 11:06 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
