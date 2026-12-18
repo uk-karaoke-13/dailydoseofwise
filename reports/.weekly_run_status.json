@@ -1,13 +1,14 @@
 {
  "title": "Weekly run 18-Dec-2026",
  "started": "18-Dec-2026 10:37",
- "updated": "18-Dec-2026 10:37",
+ "updated": "18-Dec-2026 10:38",
  "status": "running",
  "steps": [
   {
    "name": "Set up workspace",
-   "state": "started",
-   "start": "18-Dec-2026 10:37"
+   "state": "done",
+   "start": "18-Dec-2026 10:37",
+   "end": "18-Dec-2026 10:38"
   }
  ]
 }
