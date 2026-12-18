@@ -12,8 +12,10 @@
   },
   {
    "name": "Pick dates",
-   "state": "started",
-   "start": "18-Dec-2026 10:38"
+   "state": "done",
+   "start": "18-Dec-2026 10:38",
+   "end": "18-Dec-2026 10:38",
+   "note": "21-Dec to 27-Dec"
   }
  ]
 }
