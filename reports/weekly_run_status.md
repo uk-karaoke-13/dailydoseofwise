@@ -20,5 +20,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:59 SGT
 | 12 | Background reel_stevemartin_sogood | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:55 |  |
 | 13 | Render reel_ujjwal_games | ✅ done | 18-Dec-2026 10:56 | 18-Dec-2026 10:57 |  |
 | 14 | Render reel_simon_attention | ✅ done | 18-Dec-2026 10:57 | 18-Dec-2026 10:59 |  |
+| 15 | Render reel_franklin_welldone | ⏳ started | 18-Dec-2026 10:59 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
