@@ -6,5 +6,6 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:37 SGT
 
 | # | Step | Status | Started | Finished | Note |
 |---|---|---|---|---|---|
+| 1 | Set up workspace | ⏳ started | 18-Dec-2026 10:37 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
