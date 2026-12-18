@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 18-Dec-2026",
  "started": "18-Dec-2026 10:37",
- "updated": "18-Dec-2026 10:57",
+ "updated": "18-Dec-2026 10:59",
  "status": "running",
  "steps": [
   {
@@ -88,8 +88,9 @@
   },
   {
    "name": "Render reel_simon_attention",
-   "state": "started",
-   "start": "18-Dec-2026 10:57"
+   "state": "done",
+   "start": "18-Dec-2026 10:57",
+   "end": "18-Dec-2026 10:59"
   }
  ]
 }
