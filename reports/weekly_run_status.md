@@ -14,7 +14,7 @@ Started 18-Dec-2026 10:37 SGT · Last update 18-Dec-2026 10:56 SGT
 | 6 | Background reel_simon_attention | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
 | 7 | Background reel_franklin_welldone | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
 | 8 | Background reel_keller_together | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:54 |  |
-| 9 | Background reel_ujjwal_games | ⏳ started | 18-Dec-2026 10:40 |  |  |
+| 9 | Background reel_ujjwal_games | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:56 |  |
 | 10 | Background reel_wilde_experience | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:55 |  |
 | 11 | Background reel_pascal_shorter | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:55 |  |
 | 12 | Background reel_stevemartin_sogood | ✅ done | 18-Dec-2026 10:40 | 18-Dec-2026 10:55 |  |
