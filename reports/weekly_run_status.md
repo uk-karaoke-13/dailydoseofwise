@@ -17,6 +17,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:57 SGT
 | 9 | Background reel_morrison_book | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 10 | Background reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:53 |  |
 | 11 | Background reel_munger_wiser | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:54 |  |
-| 12 | Background reel_vonnegut_pretend | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 12 | Background reel_vonnegut_pretend | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:57 |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
