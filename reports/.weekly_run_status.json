@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 25-Dec-2026",
  "started": "25-Dec-2026 10:37",
- "updated": "25-Dec-2026 11:00",
+ "updated": "25-Dec-2026 11:01",
  "status": "running",
  "steps": [
   {
@@ -101,8 +101,9 @@
   },
   {
    "name": "Render reel_jobs_love",
-   "state": "started",
-   "start": "25-Dec-2026 11:00"
+   "state": "done",
+   "start": "25-Dec-2026 11:00",
+   "end": "25-Dec-2026 11:01"
   }
  ]
 }
