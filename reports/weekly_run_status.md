@@ -26,5 +26,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:04 SGT
 | 18 | Render reel_einstein_bicycle | ✅ done | 25-Dec-2026 11:01 | 25-Dec-2026 11:02 |  |
 | 19 | Render reel_vonnegut_pretend | ✅ done | 25-Dec-2026 11:02 | 25-Dec-2026 11:03 |  |
 | 20 | Check reels | ✅ done | 25-Dec-2026 11:04 | 25-Dec-2026 11:04 | 7 of 7 OK, no regeneration |
+| 21 | Upload to GitHub | ⏳ started | 25-Dec-2026 11:04 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
