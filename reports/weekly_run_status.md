@@ -13,7 +13,7 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:55 SGT
 | 5 | Voiceovers | ✅ done | 25-Dec-2026 10:39 | 25-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_jobs_love | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 7 | Background reel_gretzky_shots | ⏳ started | 25-Dec-2026 10:40 |  |  |
-| 8 | Background reel_einstein_bicycle | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 8 | Background reel_einstein_bicycle | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 9 | Background reel_morrison_book | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 10 | Background reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:53 |  |
 | 11 | Background reel_munger_wiser | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:54 |  |
