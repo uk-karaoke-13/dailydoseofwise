@@ -23,5 +23,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:01 SGT
 | 15 | Render reel_morrison_book | ✅ done | 25-Dec-2026 10:59 | 25-Dec-2026 11:00 |  |
 | 16 | Render reel_jobs_love | ✅ done | 25-Dec-2026 11:00 | 25-Dec-2026 11:01 |  |
 | 17 | Render reel_munger_wiser | ✅ done | 25-Dec-2026 11:01 | 25-Dec-2026 11:01 |  |
+| 18 | Render reel_einstein_bicycle | ⏳ started | 25-Dec-2026 11:01 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
