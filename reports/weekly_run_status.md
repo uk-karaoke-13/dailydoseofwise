@@ -12,5 +12,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:40 SGT
 | 4 | Write missing fields & plan | ✅ done | 25-Dec-2026 10:38 | 25-Dec-2026 10:39 | 6 rows written, plan for 7 |
 | 5 | Voiceovers | ✅ done | 25-Dec-2026 10:39 | 25-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_jobs_love | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 7 | Background reel_gretzky_shots | ⏳ started | 25-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
