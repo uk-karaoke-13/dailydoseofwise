@@ -1,6 +1,6 @@
 # Weekly run 25-Dec-2026 – Daily Dose of Wise
 
-Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:55 SGT
+Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:57 SGT
 
 **Status: running**
 
@@ -12,7 +12,7 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:55 SGT
 | 4 | Write missing fields & plan | ✅ done | 25-Dec-2026 10:38 | 25-Dec-2026 10:39 | 6 rows written, plan for 7 |
 | 5 | Voiceovers | ✅ done | 25-Dec-2026 10:39 | 25-Dec-2026 10:40 | 7 of 7 |
 | 6 | Background reel_jobs_love | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
-| 7 | Background reel_gretzky_shots | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 7 | Background reel_gretzky_shots | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:57 |  |
 | 8 | Background reel_einstein_bicycle | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 9 | Background reel_morrison_book | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 10 | Background reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:53 |  |
