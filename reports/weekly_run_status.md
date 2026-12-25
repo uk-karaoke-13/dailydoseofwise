@@ -21,5 +21,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:00 SGT
 | 13 | Render reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:57 | 25-Dec-2026 10:58 |  |
 | 14 | Render reel_gretzky_shots | ✅ done | 25-Dec-2026 10:58 | 25-Dec-2026 10:59 |  |
 | 15 | Render reel_morrison_book | ✅ done | 25-Dec-2026 10:59 | 25-Dec-2026 11:00 |  |
+| 16 | Render reel_jobs_love | ⏳ started | 25-Dec-2026 11:00 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
