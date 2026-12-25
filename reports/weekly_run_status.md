@@ -1,6 +1,6 @@
 # Weekly run 25-Dec-2026 – Daily Dose of Wise
 
-Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:53 SGT
+Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:54 SGT
 
 **Status: running**
 
@@ -16,7 +16,7 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:53 SGT
 | 8 | Background reel_einstein_bicycle | ⏳ started | 25-Dec-2026 10:40 |  |  |
 | 9 | Background reel_morrison_book | ⏳ started | 25-Dec-2026 10:40 |  |  |
 | 10 | Background reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:53 |  |
-| 11 | Background reel_munger_wiser | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 11 | Background reel_munger_wiser | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:54 |  |
 | 12 | Background reel_vonnegut_pretend | ⏳ started | 25-Dec-2026 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._

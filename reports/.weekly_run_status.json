@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 25-Dec-2026",
  "started": "25-Dec-2026 10:37",
- "updated": "25-Dec-2026 10:53",
+ "updated": "25-Dec-2026 10:54",
  "status": "running",
  "steps": [
   {
@@ -67,8 +67,9 @@
   },
   {
    "name": "Background reel_munger_wiser",
-   "state": "started",
-   "start": "25-Dec-2026 10:40"
+   "state": "done",
+   "start": "25-Dec-2026 10:40",
+   "end": "25-Dec-2026 10:54"
   },
   {
    "name": "Background reel_vonnegut_pretend",
