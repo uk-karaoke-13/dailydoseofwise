@@ -8,5 +8,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:38 SGT
 |---|---|---|---|---|---|
 | 1 | Set up workspace | ✅ done | 25-Dec-2026 10:37 | 25-Dec-2026 10:37 | ok |
 | 2 | Pick dates | ✅ done | 25-Dec-2026 10:38 | 25-Dec-2026 10:38 | 28-Dec – 03-Jan, 07:30 SGT |
+| 3 | Pick 7 quotes | ⏳ started | 25-Dec-2026 10:38 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
