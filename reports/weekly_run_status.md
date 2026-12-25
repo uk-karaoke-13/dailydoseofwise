@@ -1,6 +1,6 @@
 # Weekly run 25-Dec-2026 – Daily Dose of Wise
 
-Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:58 SGT
+Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:59 SGT
 
 **Status: running**
 
@@ -19,6 +19,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:58 SGT
 | 11 | Background reel_munger_wiser | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:54 |  |
 | 12 | Background reel_vonnegut_pretend | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:57 |  |
 | 13 | Render reel_ujjwal_effort | ✅ done | 25-Dec-2026 10:57 | 25-Dec-2026 10:58 |  |
-| 14 | Render reel_gretzky_shots | ⏳ started | 25-Dec-2026 10:58 |  |  |
+| 14 | Render reel_gretzky_shots | ✅ done | 25-Dec-2026 10:58 | 25-Dec-2026 10:59 |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
