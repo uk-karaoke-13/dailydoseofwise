@@ -1,6 +1,6 @@
 # Weekly run 25-Dec-2026 – Daily Dose of Wise
 
-Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:54 SGT
+Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:55 SGT
 
 **Status: running**
 
@@ -11,7 +11,7 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 10:54 SGT
 | 3 | Pick 7 quotes | ✅ done | 25-Dec-2026 10:38 | 25-Dec-2026 10:38 | 1 Ujjwal + 3 famous + 3 lesser-known |
 | 4 | Write missing fields & plan | ✅ done | 25-Dec-2026 10:38 | 25-Dec-2026 10:39 | 6 rows written, plan for 7 |
 | 5 | Voiceovers | ✅ done | 25-Dec-2026 10:39 | 25-Dec-2026 10:40 | 7 of 7 |
-| 6 | Background reel_jobs_love | ⏳ started | 25-Dec-2026 10:40 |  |  |
+| 6 | Background reel_jobs_love | ✅ done | 25-Dec-2026 10:40 | 25-Dec-2026 10:55 |  |
 | 7 | Background reel_gretzky_shots | ⏳ started | 25-Dec-2026 10:40 |  |  |
 | 8 | Background reel_einstein_bicycle | ⏳ started | 25-Dec-2026 10:40 |  |  |
 | 9 | Background reel_morrison_book | ⏳ started | 25-Dec-2026 10:40 |  |  |
