@@ -1,6 +1,6 @@
 # Weekly run 25-Dec-2026 – Daily Dose of Wise
 
-Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:04 SGT
+Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:05 SGT
 
 **Status: running**
 
@@ -27,6 +27,6 @@ Started 25-Dec-2026 10:37 SGT · Last update 25-Dec-2026 11:04 SGT
 | 19 | Render reel_vonnegut_pretend | ✅ done | 25-Dec-2026 11:02 | 25-Dec-2026 11:03 |  |
 | 20 | Check reels | ✅ done | 25-Dec-2026 11:04 | 25-Dec-2026 11:04 | 7 of 7 OK, no regeneration |
 | 21 | Upload to GitHub | ✅ done | 25-Dec-2026 11:04 | 25-Dec-2026 11:04 | 7 reels, commit 9a2975c |
-| 22 | Schedule in Buffer | ⏳ started | 25-Dec-2026 11:04 |  |  |
+| 22 | Schedule in Buffer | ✅ done | 25-Dec-2026 11:04 | 25-Dec-2026 11:05 | 14 posts (7 IG + 7 YT) scheduled |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
