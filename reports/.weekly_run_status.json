@@ -20,8 +20,10 @@
   },
   {
    "name": "Pick 7 quotes",
-   "state": "started",
-   "start": "25-Dec-2026 10:38"
+   "state": "done",
+   "start": "25-Dec-2026 10:38",
+   "end": "25-Dec-2026 10:38",
+   "note": "1 Ujjwal + 3 famous + 3 lesser-known"
   }
  ]
 }
