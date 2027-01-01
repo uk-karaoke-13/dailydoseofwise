@@ -1,7 +1,7 @@
 {
  "title": "Weekly run 01-Jan-2027",
  "started": "01-Jan-2027 10:37",
- "updated": "01-Jan-2027 10:38",
+ "updated": "01-Jan-2027 10:39",
  "status": "running",
  "steps": [
   {
@@ -20,8 +20,10 @@
   },
   {
    "name": "Pick quotes",
-   "state": "started",
-   "start": "01-Jan-2027 10:38"
+   "state": "done",
+   "start": "01-Jan-2027 10:38",
+   "end": "01-Jan-2027 10:39",
+   "note": "4: Mandela, Duckworth, Rohn, Kahneman"
   }
  ]
 }
