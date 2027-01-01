@@ -1,6 +1,6 @@
 # Weekly run 01-Jan-2027 – Daily Dose of Wise
 
-Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:55 SGT
+Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:56 SGT
 
 **Status: running**
 
@@ -11,7 +11,7 @@ Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:55 SGT
 | 3 | Pick quotes | ✅ done | 01-Jan-2027 10:38 | 01-Jan-2027 10:39 | 4: Mandela, Duckworth, Rohn, Kahneman |
 | 4 | Write missing fields & plan | ✅ done | 01-Jan-2027 10:39 | 01-Jan-2027 10:39 | 4 rows written to sheet |
 | 5 | Voiceovers | ✅ done | 01-Jan-2027 10:39 | 01-Jan-2027 10:40 | 4 of 4 |
-| 6 | Background reel_rohn_discipline | ⏳ started | 01-Jan-2027 10:40 |  |  |
+| 6 | Background reel_rohn_discipline | ✅ done | 01-Jan-2027 10:40 | 01-Jan-2027 10:56 |  |
 | 7 | Background reel_kahneman_important | ✅ done | 01-Jan-2027 10:40 | 01-Jan-2027 10:55 |  |
 | 8 | Background reel_mandela_courage | ⏳ started | 01-Jan-2027 10:40 |  |  |
 | 9 | Background reel_duckworth_endurance | ⏳ started | 01-Jan-2027 10:40 |  |  |
