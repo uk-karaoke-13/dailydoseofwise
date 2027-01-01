@@ -14,5 +14,6 @@ Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:40 SGT
 | 6 | Background reel_rohn_discipline | ⏳ started | 01-Jan-2027 10:40 |  |  |
 | 7 | Background reel_kahneman_important | ⏳ started | 01-Jan-2027 10:40 |  |  |
 | 8 | Background reel_mandela_courage | ⏳ started | 01-Jan-2027 10:40 |  |  |
+| 9 | Background reel_duckworth_endurance | ⏳ started | 01-Jan-2027 10:40 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
