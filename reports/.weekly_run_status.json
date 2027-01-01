@@ -24,6 +24,11 @@
    "start": "01-Jan-2027 10:38",
    "end": "01-Jan-2027 10:39",
    "note": "4: Mandela, Duckworth, Rohn, Kahneman"
+  },
+  {
+   "name": "Write missing fields & plan",
+   "state": "started",
+   "start": "01-Jan-2027 10:39"
   }
  ]
 }
