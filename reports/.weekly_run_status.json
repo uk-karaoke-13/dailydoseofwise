@@ -93,6 +93,11 @@
    "start": "01-Jan-2027 11:02",
    "end": "01-Jan-2027 11:02",
    "note": "4 of 4 ok (Duckworth VO shortened to 14 s)"
+  },
+  {
+   "name": "Upload to GitHub",
+   "state": "started",
+   "start": "01-Jan-2027 11:02"
   }
  ]
 }
