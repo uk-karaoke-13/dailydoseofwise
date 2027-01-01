@@ -21,6 +21,6 @@ Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 11:03 SGT
 | 13 | Render reel_kahneman_important | ✅ done | 01-Jan-2027 11:00 | 01-Jan-2027 11:00 |  |
 | 14 | Check reels | ✅ done | 01-Jan-2027 11:02 | 01-Jan-2027 11:02 | 4 of 4 ok (Duckworth VO shortened to 14 s) |
 | 15 | Upload to GitHub | ✅ done | 01-Jan-2027 11:02 | 01-Jan-2027 11:03 | 4 reels, commit 9e8c783 |
-| 16 | Schedule in Buffer | ⏳ started | 01-Jan-2027 11:03 |  |  |
+| 16 | Schedule in Buffer | ❌ failed | 01-Jan-2027 11:03 | 01-Jan-2027 11:03 | IG 4 of 4; YT 0 of 4 (Buffer free plan: no YouTube auto-publish) |
 
 _Times are Singapore time. This file is overwritten by every weekly run._

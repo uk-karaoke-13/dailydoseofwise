@@ -103,8 +103,10 @@
   },
   {
    "name": "Schedule in Buffer",
-   "state": "started",
-   "start": "01-Jan-2027 11:03"
+   "state": "failed",
+   "start": "01-Jan-2027 11:03",
+   "end": "01-Jan-2027 11:03",
+   "note": "IG 4 of 4; YT 0 of 4 (Buffer free plan: no YouTube auto-publish)"
   }
  ]
 }
