@@ -16,5 +16,6 @@ Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:58 SGT
 | 8 | Background reel_mandela_courage | ✅ done | 01-Jan-2027 10:40 | 01-Jan-2027 10:57 |  |
 | 9 | Background reel_duckworth_endurance | ✅ done | 01-Jan-2027 10:40 | 01-Jan-2027 10:57 |  |
 | 10 | Render reel_mandela_courage | ✅ done | 01-Jan-2027 10:57 | 01-Jan-2027 10:58 |  |
+| 11 | Render reel_duckworth_endurance | ⏳ started | 01-Jan-2027 10:58 |  |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
