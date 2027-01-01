@@ -6,8 +6,10 @@
  "steps": [
   {
    "name": "Set up workspace",
-   "state": "started",
-   "start": "01-Jan-2027 10:37"
+   "state": "done",
+   "start": "01-Jan-2027 10:37",
+   "end": "01-Jan-2027 10:37",
+   "note": "tools, voices, fonts, keys"
   }
  ]
 }
