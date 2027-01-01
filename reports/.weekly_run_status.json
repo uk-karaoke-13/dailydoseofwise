@@ -27,8 +27,10 @@
   },
   {
    "name": "Write missing fields & plan",
-   "state": "started",
-   "start": "01-Jan-2027 10:39"
+   "state": "done",
+   "start": "01-Jan-2027 10:39",
+   "end": "01-Jan-2027 10:39",
+   "note": "4 rows written to sheet"
   }
  ]
 }
