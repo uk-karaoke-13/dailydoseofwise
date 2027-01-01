@@ -10,6 +10,11 @@
    "start": "01-Jan-2027 10:37",
    "end": "01-Jan-2027 10:37",
    "note": "tools, voices, fonts, keys"
+  },
+  {
+   "name": "Pick dates",
+   "state": "started",
+   "start": "01-Jan-2027 10:37"
   }
  ]
 }
