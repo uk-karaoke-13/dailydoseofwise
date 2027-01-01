@@ -2,7 +2,7 @@
 
 Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 11:04 SGT
 
-**Status: running**
+**Status: Process completed – 4 reels scheduled 06-Jan – 09-Jan (Instagram only; YouTube blocked on Buffer free plan) (with 1 failed step(s))**
 
 | # | Step | Status | Started | Finished | Note |
 |---|---|---|---|---|---|
