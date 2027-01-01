@@ -83,8 +83,9 @@
   },
   {
    "name": "Render reel_kahneman_important",
-   "state": "started",
-   "start": "01-Jan-2027 11:00"
+   "state": "done",
+   "start": "01-Jan-2027 11:00",
+   "end": "01-Jan-2027 11:00"
   }
  ]
 }
