@@ -1,6 +1,6 @@
 # Weekly run 01-Jan-2027 – Daily Dose of Wise
 
-Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:59 SGT
+Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 11:00 SGT
 
 **Status: running**
 
@@ -17,6 +17,6 @@ Started 01-Jan-2027 10:37 SGT · Last update 01-Jan-2027 10:59 SGT
 | 9 | Background reel_duckworth_endurance | ✅ done | 01-Jan-2027 10:40 | 01-Jan-2027 10:57 |  |
 | 10 | Render reel_mandela_courage | ✅ done | 01-Jan-2027 10:57 | 01-Jan-2027 10:58 |  |
 | 11 | Render reel_duckworth_endurance | ✅ done | 01-Jan-2027 10:58 | 01-Jan-2027 10:59 |  |
-| 12 | Render reel_rohn_discipline | ⏳ started | 01-Jan-2027 10:59 |  |  |
+| 12 | Render reel_rohn_discipline | ✅ done | 01-Jan-2027 10:59 | 01-Jan-2027 11:00 |  |
 
 _Times are Singapore time. This file is overwritten by every weekly run._
